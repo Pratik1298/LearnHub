@@ -12,4 +12,7 @@ describe('formatLessonCount', () => {
   it('shows a friendly message when there are no lessons', () => {
     expect(formatLessonCount(0)).toBe('No lessons yet');
   });
+  it('rejects negative count', () => {
+      expect(() => formatLessonCount(-5)).toThrow('Count cannot be negative');
+    });
 });

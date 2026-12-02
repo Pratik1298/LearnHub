@@ -1,0 +1,80 @@
+import { Course } from '../models/course.model';
+
+export const MOCK_COURSES: Course[] = [
+  {
+    id: 'c-1',
+    slug: 'intro-to-typescript',
+    title: 'Intro to TypeScript',
+    summary: 'Types, interfaces and generics from zero.',
+    category: 'Programming',
+    level: 'beginner',
+    status: 'published',
+    tags: ['typescript', 'javascript'],
+    authorId: 'u-2',
+    reviewerId: 'u-3',
+    version: 3,
+    createdAt: '2026-03-01T10:00:00Z',
+    updatedAt: '2026-04-02T10:00:00Z',
+    publishedAt: '2026-04-02T10:00:00Z',
+    modules: [
+      {
+        id: 'm-1',
+        title: 'Getting started',
+        lessons: [
+          { id: 'l-1', title: 'Why TypeScript?', type: 'video', durationMinutes: 8 },
+          { id: 'l-2', title: 'Installing the compiler', type: 'article', durationMinutes: 5 },
+        ],
+      },
+      {
+        id: 'm-2',
+        title: 'Types in depth',
+        lessons: [
+          { id: 'l-3', title: 'Primitive types', type: 'video', durationMinutes: 12 },
+          { id: 'l-4', title: 'Interfaces', type: 'video', durationMinutes: 15 },
+          { id: 'l-5', title: 'Check your knowledge', type: 'quiz', durationMinutes: 10 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'c-2',
+    slug: 'angular-signals',
+    title: 'Angular Signals in Practice',
+    summary: 'State that updates the screen by itself.',
+    category: 'Frontend',
+    level: 'intermediate',
+    status: 'in_review',
+    tags: ['angular', 'signals'],
+    authorId: 'u-2',
+    reviewerId: 'u-3',
+    version: 1,
+    createdAt: '2026-10-01T10:00:00Z',
+    updatedAt: '2026-11-20T10:00:00Z',
+    modules: [
+      {
+        id: 'm-3',
+        title: 'Signals basics',
+        lessons: [
+          { id: 'l-6', title: 'signal() and computed()', type: 'video', durationMinutes: 20 },
+          { id: 'l-7', title: 'effect()', type: 'article', durationMinutes: 7 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'c-3',
+    slug: 'sql-for-reports',
+    title: 'SQL for Reports',
+    summary: 'From SELECT to dashboards.',
+    category: 'Data',
+    level: 'beginner',
+    status: 'draft',
+    tags: [],
+    authorId: 'u-2',
+    reviewerId: null,
+    version: 1,
+    createdAt: '2026-11-15T10:00:00Z',
+    updatedAt: '2026-11-15T10:00:00Z',
+    modules: [],
+  },
+];
